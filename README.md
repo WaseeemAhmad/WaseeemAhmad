@@ -104,11 +104,11 @@ I'm currently **open to remote freelance and contract work** — full stack deve
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Fractional CTO: When It Makes Sense, and When You Are Just Avoiding a Hiring Decision](https://waseemahmad.dev/blog/fractional-cto-when-to-hire)
 - [What a Software Maintenance Retainer Should Cover — and What You Are Being Overcharged For](https://waseemahmad.dev/blog/software-maintenance-retainer-scope-guide)
 - [The Bill for Shipping a Prototype to Production](https://waseemahmad.dev/blog/prototype-to-production-cost)
 - [Does Your Team Need MCP, or Just an API Key?](https://waseemahmad.dev/blog/mcp-server-business-case-vs-api-key)
 - [What a Customer Support AI Will and Won&#39;t Handle, Honestly](https://waseemahmad.dev/blog/ai-customer-support-deflection-rate-honest-guide)
-- [Before You Approve an LLM Feature: Six Questions That Predict Whether It Ships](https://waseemahmad.dev/blog/llm-feature-approval-checklist)
 <!-- BLOG-POST-LIST:END -->
 
 *[View all articles →](https://waseemahmad.dev/blog)*
