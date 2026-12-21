@@ -104,11 +104,11 @@ I'm currently **open to remote freelance and contract work** — full stack deve
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Letting AI Write Your Code Without Shipping Its Bugs](https://waseemahmad.dev/blog/ai-generated-code-review-policy)
 - [What a Payments and Compliance Review Finds in a Betting Platform](https://waseemahmad.dev/blog/betting-platform-compliance-review-findings)
 - [E-commerce AI: Which Automations Actually Return Money](https://waseemahmad.dev/blog/ecommerce-ai-automation-roi)
 - [Why Your AI SaaS Demo Converts and Your Product Churns](https://waseemahmad.dev/blog/ai-saas-demo-to-production-churn)
 - [What Your SaaS Architecture Will Cost You at 10x the Users](https://waseemahmad.dev/blog/saas-scaling-architecture-cost-10x-users)
-- [Fractional CTO: When It Makes Sense, and When You Are Just Avoiding a Hiring Decision](https://waseemahmad.dev/blog/fractional-cto-when-to-hire)
 <!-- BLOG-POST-LIST:END -->
 
 *[View all articles →](https://waseemahmad.dev/blog)*
