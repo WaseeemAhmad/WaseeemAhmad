@@ -104,11 +104,11 @@ I'm currently **open to remote freelance and contract work** — full stack deve
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Build, Buy, or iPaaS: How to Decide Before You Spend](https://waseemahmad.dev/blog/build-buy-ipaas-integration-decision)
+- [Salesforce and HubSpot AI Integrations: What Breaks After Go-Live](https://waseemahmad.dev/blog/salesforce-hubspot-ai-integration-cost-after-go-live)
 - [Letting AI Write Your Code Without Shipping Its Bugs](https://waseemahmad.dev/blog/ai-generated-code-review-policy)
 - [What a Payments and Compliance Review Finds in a Betting Platform](https://waseemahmad.dev/blog/betting-platform-compliance-review-findings)
 - [E-commerce AI: Which Automations Actually Return Money](https://waseemahmad.dev/blog/ecommerce-ai-automation-roi)
-- [Why Your AI SaaS Demo Converts and Your Product Churns](https://waseemahmad.dev/blog/ai-saas-demo-to-production-churn)
-- [What Your SaaS Architecture Will Cost You at 10x the Users](https://waseemahmad.dev/blog/saas-scaling-architecture-cost-10x-users)
 <!-- BLOG-POST-LIST:END -->
 
 *[View all articles →](https://waseemahmad.dev/blog)*
