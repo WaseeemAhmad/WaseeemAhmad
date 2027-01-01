@@ -104,11 +104,11 @@ I'm currently **open to remote freelance and contract work** — full stack deve
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Zapier Is Costing You More Than You Think: When to Move, and What It Costs](https://waseemahmad.dev/blog/zapier-cost-scale-migration)
 - [What Automating the Wrong Process Actually Costs You](https://waseemahmad.dev/blog/business-process-automation-roi-wrong-process)
 - [Build, Buy, or iPaaS: How to Decide Before You Spend](https://waseemahmad.dev/blog/build-buy-ipaas-integration-decision)
 - [Salesforce and HubSpot AI Integrations: What Breaks After Go-Live](https://waseemahmad.dev/blog/salesforce-hubspot-ai-integration-cost-after-go-live)
 - [Letting AI Write Your Code Without Shipping Its Bugs](https://waseemahmad.dev/blog/ai-generated-code-review-policy)
-- [What a Payments and Compliance Review Finds in a Betting Platform](https://waseemahmad.dev/blog/betting-platform-compliance-review-findings)
 <!-- BLOG-POST-LIST:END -->
 
 *[View all articles →](https://waseemahmad.dev/blog)*
